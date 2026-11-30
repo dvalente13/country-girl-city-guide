@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Contact Country Girl City Guide with questions, ideas, and outfit inspiration." name="description"/>
+<title>Contact | Country Girl City Guide</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Module 5: Tailwind CSS utilities (tw- prefix keeps the existing design system intact) -->
+<script>tailwind = { config: { prefix: 'tw-' } };</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Font Awesome Free icon library -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link href="styles.css" rel="stylesheet"/><script defer="" src="script.js"></script>
+<script defer src="translations-fallback.js"></script>
+<script defer src="i18n.js"></script></head>
+<body>
+<a class="skip-link" href="#main"><span data-i18n="t3">Skip to content</span></a>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">CG</span><span><span data-i18n="t4">Country Girl</span><em><span data-i18n="t5">City Guide</span></em></span></a><nav aria-label="Main navigation" class="main-nav"><a href="index.html"><span data-i18n="t6">Home</span></a><a href="about.html"><span data-i18n="t7">About</span></a><a href="tips.html"><span data-i18n="t8">City Tips</span></a><a href="style.html"><span data-i18n="t9">Style &amp; Outfits</span></a><a aria-current="page" class="active" href="contact.html"><span data-i18n="t10">Contact</span></a></nav><div aria-label="Choose language" class="language-switcher" role="group"><button aria-pressed="true" class="language-option" data-lang="en" type="button">English</button><button aria-pressed="false" class="language-option" data-lang="pt" type="button">Português</button></div><button class="theme-toggle tw-inline-flex tw-items-center tw-gap-2" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon" aria-hidden="true"></i><span data-theme-label>Dark mode</span></button>
+</header>
+<main id="main">
+<section class="page-hero page-hero-sage"><p class="eyebrow"><span data-i18n="t74">Let's chat</span></p><h1><span data-i18n="t75">Have a thought?</span><br/><span><span data-i18n="t76">Send it our way.</span></span></h1><p><span data-i18n="t77">Have a city tip, outfit idea, or question you want to share? Fill out the form below. We'd love to hear from you.</span></p></section>
+<section class="contact-layout section-padding">
+<div class="contact-copy"><p class="eyebrow"><span data-i18n="t78">Your voice belongs here</span></p><h2><span data-i18n="t79">Every good guide grows from a conversation.</span></h2><p><span data-i18n="t80">Use the form to share suggestions for future topics, tell us which tips helped you, or recommend a style idea you'd like to see on the site.</span></p><div class="contact-detail"><span class="contact-icon">✳</span><div><strong><span data-i18n="t81">Ideas are always welcome</span></strong><p><span data-i18n="t82">City discoveries, favorite outfit combinations, and questions from your own journey.</span></p></div></div><div class="contact-detail"><span class="contact-icon">♡</span><div><strong><span data-i18n="t83">Keep it kind</span></strong><p><span data-i18n="t84">This is a space for encouragement, curiosity, and being yourself.</span></p></div></div><img alt="A bright, welcoming workspace with plants and natural light" class="contact-photo" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/></div>
+<form class="contact-form" id="contact-form">
+<h2><span data-i18n="t85">Send a message</span></h2><p class="form-intro"><span data-i18n="t86">All fields are required.</span></p>
+<label for="name"><span data-i18n="t87">Your name</span></label><input autocomplete="name" data-i18n-placeholder="p98" id="name" name="name" placeholder="First and last name" required="" type="text"/>
+<label for="email"><span data-i18n="t88">Email address</span></label><input autocomplete="email" data-i18n-placeholder="p99" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+<label for="topic"><span data-i18n="t89">What's it about?</span></label><select id="topic" name="topic" required=""><option value=""><span data-i18n="t90">Choose a topic</span></option><option><span data-i18n="t91">Country-to-city tips</span></option><option><span data-i18n="t92">Style and outfit ideas</span></option><option><span data-i18n="t93">Website feedback</span></option><option><span data-i18n="t94">Something else</span></option></select>
+<label for="message"><span data-i18n="t95">Your message</span></label><textarea data-i18n-placeholder="p100" id="message" name="message" placeholder="Tell us what's on your mind..." required="" rows="5"></textarea>
+<button class="button button-dark" type="submit"><span data-i18n="t96">Send message</span><span aria-hidden="true">→</span></button>
+<p aria-live="polite" class="form-message" id="form-message" role="status"></p>
+<p class="form-note"><span data-i18n="t97">Demo form: your message is not sent to a server.</span></p>
+</form>
+</section>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="index.html"><span data-i18n="t47">Country Girl City Guide</span></a><p><span data-i18n="t48">Stay true to your roots. Make room for what's next.</span></p><div><a href="about.html"><span data-i18n="t7">About</span></a><a href="tips.html"><span data-i18n="t8">City Tips</span></a><a href="style.html"><span data-i18n="t9">Style &amp; Outfits</span></a></div><small><span data-i18n="t49">© 2026 Country Girl City Guide · Made for the in-between girl.</span></small><p class="localized-date"><span data-date-label="">Today: </span><time id="localized-date"></time></p></footer>
+</body>
+</html>
